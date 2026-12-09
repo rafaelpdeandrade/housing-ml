@@ -10,8 +10,8 @@ cliente → API (FastAPI) → carrega o modelo → devolve o preço
 <br> <br>
 
 **Ordem de construção (cada etapa depende apenas das anteriores):**  
-<img width="666" height="523" alt="image" src="https://github.com/user-attachments/assets/e2ebd0ed-fae7-40fa-b0b3-220e726f9330" />
+<img width="821" height="647" alt="image" src="https://github.com/user-attachments/assets/39361a57-a8a2-492b-a6a7-0f934bf7fdce" />
 <br> <br>
 **Estrutura final de pastas:**
 <br> <br>
-<img width="663" height="233" alt="image" src="https://github.com/user-attachments/assets/dac2a9da-4ca3-4d0e-a5cf-6cb920875499" />
+<img width="831" height="303" alt="image" src="https://github.com/user-attachments/assets/7f36d6e4-ca2e-47ec-bd04-c517f6cf07c7" />
