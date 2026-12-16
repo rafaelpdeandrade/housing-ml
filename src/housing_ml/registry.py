@@ -9,8 +9,8 @@ logger = logging.getLogger(__name__)
 MODEL_FILE = "model.joblib"
 METADATA_FILE = "metadata.json"
 
-@dataclass
-class ModelArtifacts(fronze=True):
+@dataclass(frozen=True)
+class ModelArtifacts:
     model: object
     metadata: dict
 

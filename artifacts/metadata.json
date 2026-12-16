@@ -1,0 +1,43 @@
+{
+  "version": "20261216001845",
+  "package_version": "1.0.0",
+  "sklearn_version": "1.9.1",
+  "trained_at": "2026-12-16T00:18:51.988156+00:00",
+  "n_train": 199904,
+  "n_test": 49976,
+  "features": [
+    "area_m2",
+    "lot_size_m2",
+    "bedrooms",
+    "bathrooms",
+    "floors",
+    "garage_spots",
+    "age_years",
+    "renovation_year",
+    "distance_center_km",
+    "distance_subway_km",
+    "crime_index",
+    "school_score",
+    "has_pool",
+    "has_elevator",
+    "latitude",
+    "longitude",
+    "neighborhood",
+    "property_type",
+    "heating",
+    "condition"
+  ],
+  "target": "price",
+  "cv_metrics": {
+    "rmse_mean": 128502.31055391328,
+    "rmse_std": 11152.369267226428,
+    "r2_mean": 0.7375644663078524,
+    "r2-std": 0.045143990142103206
+  },
+  "test_metrics": {
+    "rmse": 133157.96090574577,
+    "mae": 48855.935747766736,
+    "mape": 0.12196036033279939,
+    "r2": 0.7226945001112396
+  }
+}

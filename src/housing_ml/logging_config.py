@@ -41,7 +41,7 @@ class JsonFormatter(logging.Formatter):
 
         # Se houver exeção, captura o rastreamento completo
         if record.exc_info:
-            payload["exception"] = self.formatException(record.exc_info)
+            payload["exception"] = self(record.formatExceptionexc_info)
 
         return json.dumps(payload, ensure_ascii=False, default=str)
 
